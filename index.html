@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vande Digital Academy | Practical Training Academy</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Learn practical digital skills in Digital Marketing and Video Editing. Online and offline courses with live projects, mentor support, and real-world execution.">
+    <meta name="keywords" content="digital marketing academy, video editing course, offline training jodhpur, online practical learning, vande digital academy">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <!-- SVG Logo Icon similar to the V monogram in the UI image -->
+                <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#FFCC00"/>
+                    <path d="M2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="#FFCC00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="logo-text"><span class="accent">VANDE</span> DIGITAL <span class="logo-sub">ACADEMY</span></span>
+            </a>
+            <nav class="nav-menu" id="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#tracks" class="nav-link">Courses</a>
+                <a href="#practical-focus" class="nav-link">About Us</a>
+                <a href="#why-us" class="nav-link">Why Us</a>
+                <a href="#methodology" class="nav-link">Learning Process</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+            <div class="header-cta">
+                <a href="#counselling-modal" class="btn btn-primary nav-cta-btn" id="talk-counsellor-nav">
+                    Talk To Our Counsellor <span class="emoji">🎧</span>
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        ONLINE &amp; OFFLINE PRACTICAL TRAINING ACADEMY
+                    </div>
+                    <h1 class="hero-title">
+                        Learn Digital Skills That Help You Build <span class="accent">Real Career Opportunities.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Vande Digital Academy helps students, beginners, freelancers, and creators learn practical skills like Digital Marketing and Video Editing through real projects, mentor guidance, and hands-on practice.
+                    </p>
+                    
+                    <!-- Bullet Highlights Card -->
+                    <div class="hero-highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#FFCC00"/>
+                            </svg>
+                        </div>
+                        <div class="highlight-text">
+                            <strong>No random theory. No confusing tutorials.</strong>
+                            <p>Just structured learning, practical tasks, and real-world skill building.</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#tracks" class="btn btn-primary" id="explore-courses-btn">
+                            Explore Courses <span class="btn-arrow">➔</span>
+                        </a>
+                        <a href="#counselling-modal" class="btn btn-secondary" id="talk-counsellor-hero">
+                            Talk To Our Counsellor <span class="emoji">🎧</span>
+                        </a>
+                    </div>
+
+                    <!-- Bottom Horizontal Feature list -->
+                    <div class="hero-feature-bar">
+                        <div class="feature-bar-item">
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="#FFCC00"/></svg>
+                            <span>Online &amp; Offline Classes</span>
+                        </div>
+                        <div class="feature-bar-item">
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#FFCC00"/></svg>
+                            <span>Beginner Friendly Training</span>
+                        </div>
+                        <div class="feature-bar-item">
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="#FFCC00"/></svg>
+                            <span>Practical Projects</span>
+                        </div>
+                        <div class="feature-bar-item">
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="#FFCC00"/></svg>
+                            <span>Mentor Support</span>
+                        </div>
+                        <div class="feature-bar-item">
+                            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="#FFCC00"/></svg>
+                            <span>Career-Focused Skills</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Visual Workplace Mockup & floating cards -->
+                <div class="hero-visual">
+                    <div class="creator-visual-container">
+                        <!-- Creator Graphic Placeholder -->
+                        <div class="creator-illustration">
+                            <div class="monitor-screen">
+                                <div class="screen-content">
+                                    <div class="logo-screen"><span class="accent">VANDE</span> DIGITAL</div>
+                                    <div class="screen-grid">
+                                        <div class="screen-bar-chart"></div>
+                                        <div class="screen-line-chart"></div>
+                                    </div>
+                                    <div class="screen-bottom">
+                                        <span>Status: Learning By Doing</span>
+                                        <span class="active-badge">Online</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="laptop-keyboard"></div>
+                            <div class="editing-console">
+                                <div class="console-play"></div>
+                                <div class="edit-track edit-track-1"></div>
+                                <div class="edit-track edit-track-2"></div>
+                                <div class="edit-track edit-track-3"></div>
+                            </div>
+                            <div class="desk-camera">
+                                <div class="camera-lens"></div>
+                            </div>
+                            <!-- Styled outline silhouette representing the creator working -->
+                            <div class="creator-silhouette">
+                                <svg class="avatar-vector" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="30" r="16" fill="#222" stroke="#FFCC00" stroke-width="2"/>
+                                    <path d="M20 75c0-12 10-22 30-22s30 10 30 22v10H20V75z" fill="#1c1c1c" stroke="#FFCC00" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Floating Social Badges -->
+                        <div class="floating-badge yt-badge">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#FF0000"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </div>
+                        <div class="floating-badge ig-badge">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#E1306C"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </div>
+                        <div class="floating-badge fb-badge">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </div>
+                        <div class="floating-badge target-badge">
+                            <!-- Dart target visual -->
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="#FF3D00"><circle cx="12" cy="12" r="10" stroke="#FFF" stroke-width="1.5"/><circle cx="12" cy="12" r="7" fill="#FFF"/><circle cx="12" cy="12" r="4" fill="#FF3D00"/></svg>
+                        </div>
+                        <div class="floating-badge mega-badge">
+                            <!-- Megaphone icon -->
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#FFCC00"><path d="M12 2c1.1 0 2 .9 2 2v3h2c1.1 0 2 .9 2 2v2c0 1.1-.9 2-2 2h-2v3c0 1.1-.9 2-2 2h-3v3H7v-3H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2h3V4c0-1.1.9-2 2-2h3zm-2 2H9v14h1V4z"/></svg>
+                        </div>
+
+                        <!-- Stacked Marketing Funnel floating card -->
+                        <div class="marketing-funnel-card glass-card">
+                            <span class="funnel-title">Marketing Funnel</span>
+                            <div class="funnel-visualization">
+                                <div class="funnel-tier awareness">
+                                    <span>Awareness</span>
+                                </div>
+                                <div class="funnel-tier interest">
+                                    <span>Interest</span>
+                                </div>
+                                <div class="funnel-tier consideration">
+                                    <span>Consideration</span>
+                                </div>
+                                <div class="funnel-tier conversion">
+                                    <span>Conversion</span>
+                                </div>
+                            </div>
+                            <div class="funnel-check">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="#00E676"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Glowing Orbs -->
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+        </section>
+
+        <!-- Problem Section: "Most Students Learn Courses, But Still Feel Confused." -->
+        <section class="problem-section" id="problem">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Most Students Learn Courses, But Still Feel <span class="accent">Confused.</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Today, students watch tutorials, buy courses, and collect certificates, but still struggle to apply skills in real work.
+                    </p>
+                    <div class="problem-alert-box">
+                        <strong>The problem is not effort.</strong> The problem is lack of proper guidance, practice, and structured learning.
+                    </div>
+                </div>
+
+                <div class="problem-grid">
+                    <!-- Card 1 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Play/Video Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                        </div>
+                        <h3>Random YouTube Tutorials</h3>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Laptop Error Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>
+                        </div>
+                        <h3>No Practical Projects</h3>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Directions/Compass Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                        </div>
+                        <h3>No Clear Career Direction</h3>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Theory/Book Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg>
+                        </div>
+                        <h3>Only Theory, No Execution</h3>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Mentor outline Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                        </div>
+                        <h3>No Mentor Guidance</h3>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="problem-card">
+                        <div class="problem-icon-container red-glow">
+                            <!-- Sad face Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FF1744"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5s.67 1.5 1.5 1.5zm3.5 3c-2.33 0-4.31 1.46-5.11 3.5h10.22c-.8-2.04-2.78-3.5-5.11-3.5z"/></svg>
+                        </div>
+                        <h3>No Confidence To Start Work</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical Focus section: "Vande Digital Academy Makes Learning Practical..." -->
+        <section class="practical-focus-section" id="practical-focus">
+            <div class="container practical-focus-container">
+                <!-- Left Column: Classroom Visual (using high fidelity CSS Mockup) -->
+                <div class="practical-visual">
+                    <div class="classroom-mockup glass-card">
+                        <div class="board-header">
+                            <span class="board-dot"></span> Classroom Dashboard
+                        </div>
+                        <div class="board-screen">
+                            <div class="presentation-slide">
+                                <h3>Practical Application Workflow</h3>
+                                <div class="slide-flow">
+                                    <span class="flow-box">Mentor Tip</span>
+                                    <span class="flow-arrow">➔</span>
+                                    <span class="flow-box accent-box">Practice Task</span>
+                                    <span class="flow-arrow">➔</span>
+                                    <span class="flow-box">Review</span>
+                                </div>
+                            </div>
+                            <div class="student-desks">
+                                <div class="desk-indicator">Mentor Desk</div>
+                                <div class="desks-grid">
+                                    <span>Laptop 1</span>
+                                    <span>Laptop 2</span>
+                                    <span>Laptop 3</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Description & Milestones -->
+                <div class="practical-content">
+                    <h2 class="section-title">
+                        Vande Digital Academy Makes Learning <span class="accent">Practical, Simple, And Career-Focused.</span>
+                    </h2>
+                    <p class="section-desc text-muted">
+                        At Vande Digital Academy, students learn skills step by step through practical training, real examples, assignments, and project-based learning. 
+                    </p>
+                    <p class="section-desc text-muted">
+                        Our goal is not just to teach tools. Our goal is to help you understand how real digital work is done.
+                    </p>
+                    
+                    <!-- 4 milestones layout -->
+                    <div class="milestones-horizontal">
+                        <div class="milestone-item">
+                            <div class="milestone-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#FFCC00"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+                            </div>
+                            <div class="milestone-text">
+                                <strong>Learn</strong>
+                                <p>the skill.</p>
+                            </div>
+                        </div>
+                        <div class="milestone-item">
+                            <div class="milestone-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#FFCC00"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                            </div>
+                            <div class="milestone-text">
+                                <strong>Practice</strong>
+                                <p>the skill.</p>
+                            </div>
+                        </div>
+                        <div class="milestone-item">
+                            <div class="milestone-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#FFCC00"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                            </div>
+                            <div class="milestone-text">
+                                <strong>Apply</strong>
+                                <p>the skill.</p>
+                            </div>
+                        </div>
+                        <div class="milestone-item">
+                            <div class="milestone-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="#FFCC00"><path d="M12 2L2 7l10 5 10-5-10-5zm0 18l-10-5 10 5 10-5-10 5z"/></svg>
+                            </div>
+                            <div class="milestone-text">
+                                <strong>Build</strong>
+                                <p>your future.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Choose Your Skill Track section -->
+        <section class="tracks-section" id="tracks">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Choose Your <span class="accent">Skill Track</span></h2>
+                </div>
+
+                <div class="tracks-grid">
+                    <!-- Track 1: Digital Marketing -->
+                    <div class="track-card glass-card">
+                        <div class="track-card-body">
+                            <div class="track-main-info">
+                                <h3 class="track-card-title">Digital Marketing</h3>
+                                <p class="track-card-desc">
+                                    Learn how digital marketing actually works from content strategy to social media, lead generation, ads, funnels, and business growth systems.
+                                </p>
+                                <ul class="track-bullets">
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Social Media Marketing</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Marketing Funnels</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Content Strategy</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Audience Understanding</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Lead Generation</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Campaign Planning</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Digital Advertising Basics</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Real Marketing Execution</span>
+                                    </li>
+                                </ul>
+                                <a href="#enroll-form-anchor" class="btn btn-primary track-cta" onclick="selectFormTrack('digital-marketing')">
+                                    View Digital Marketing Course ➔
+                                </a>
+                            </div>
+
+                            <!-- Visual display right side of Digital Marketing Card -->
+                            <div class="track-card-visual dm-visual">
+                                <div class="dm-illustrations">
+                                    <div class="illustration-target">
+                                        <svg viewBox="0 0 24 24" width="70" height="70" fill="#FF1744"><circle cx="12" cy="12" r="10" stroke="#FFF" stroke-width="2"/><circle cx="12" cy="12" r="7" fill="#FFF"/><circle cx="12" cy="12" r="4" fill="#FF1744"/></svg>
+                                        <div class="target-arrow"></div>
+                                    </div>
+                                    <!-- Bar graphs -->
+                                    <div class="bars-container">
+                                        <div class="bar bar-1"></div>
+                                        <div class="bar bar-2"></div>
+                                        <div class="bar bar-3"></div>
+                                    </div>
+                                    <!-- Floating social badges inside cards -->
+                                    <div class="mini-badge fb-mini">F</div>
+                                    <div class="mini-badge ig-mini">I</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Track 2: Video Editing -->
+                    <div class="track-card glass-card">
+                        <div class="track-card-body">
+                            <div class="track-main-info">
+                                <h3 class="track-card-title">Video Editing</h3>
+                                <p class="track-card-desc">
+                                    Learn professional video editing skills for social media, content creation, business videos, reels, ads, and YouTube-style videos.
+                                </p>
+                                <ul class="track-bullets">
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Editing Basics</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Color Correction</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Reels Editing</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Transitions</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Storytelling</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Content Formatting</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Audio Editing</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                        <span>Professional Workflow</span>
+                                    </li>
+                                </ul>
+                                <a href="#enroll-form-anchor" class="btn btn-primary track-cta" onclick="selectFormTrack('video-editing')">
+                                    View Video Editing Course ➔
+                                </a>
+                            </div>
+
+                            <!-- Visual display right side of Video Editing Card -->
+                            <div class="track-card-visual ve-visual">
+                                <div class="ve-illustrations">
+                                    <div class="video-timeline-mock">
+                                        <div class="timeline-head"></div>
+                                        <div class="timeline-tracks">
+                                            <div class="t-track video-t">Video Block</div>
+                                            <div class="t-track audio-t">Audio block</div>
+                                        </div>
+                                    </div>
+                                    <div class="clapperboard-mock">
+                                        <div class="clapper-top"></div>
+                                        <div class="clapper-bottom"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn Online Or Offline split section -->
+        <section class="delivery-section" id="delivery">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Learn <span class="accent">Online Or Offline</span> - Choose What <span class="accent">Works Best For You.</span>
+                    </h2>
+                </div>
+
+                <div class="delivery-grid">
+                    <!-- Online Card -->
+                    <div class="delivery-card glass-card">
+                        <div class="delivery-info">
+                            <div class="delivery-icon-box">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            </div>
+                            <h3>Online Training</h3>
+                            <p class="text-muted">
+                                Learn from anywhere with structured sessions, assignments, guidance, and practical tasks.
+                            </p>
+                        </div>
+                        <div class="delivery-preview">
+                            <!-- Laptop rendering online session -->
+                            <div class="laptop-session-mockup">
+                                <div class="screen-session">
+                                    <div class="students-grid-session">
+                                        <div class="student-stream mentor-stream">Mentor</div>
+                                        <div class="student-stream">Student 1</div>
+                                        <div class="student-stream">Student 2</div>
+                                    </div>
+                                </div>
+                                <div class="laptop-keyboard-session"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Offline Card -->
+                    <div class="delivery-card glass-card">
+                        <div class="delivery-info">
+                            <div class="delivery-icon-box">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </div>
+                            <h3>Offline Training</h3>
+                            <p class="text-muted">
+                                Join classroom-based practical training with direct mentor support, live practice, and personal guidance.
+                            </p>
+                        </div>
+                        <div class="delivery-preview">
+                            <!-- Classroom setup mockup -->
+                            <div class="classroom-preview-mockup">
+                                <div class="classroom-screen-main">Syllabus Guide</div>
+                                <div class="desks-row">
+                                    <span class="desk-item">Desk 1</span>
+                                    <span class="desk-item">Desk 2</span>
+                                    <span class="desk-item highlight-desk">You</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="delivery-note">
+                    Whether you are from <span class="accent">Jodhpur</span> or learning from another city, Vande Digital Academy gives you a flexible learning experience that helps you stay consistent.
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Students Choose Vande Digital Academy -->
+        <section class="why-us-section" id="why-us">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Why Students Choose <span class="accent">Vande Digital Academy</span>
+                    </h2>
+                </div>
+
+                <div class="why-grid">
+                    <!-- Reason 1 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                        </div>
+                        <h3>Practical Learning</h3>
+                        <p class="text-muted">You learn by doing, not just watching.</p>
+                    </div>
+
+                    <!-- Reason 2 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                        </div>
+                        <h3>Real Projects</h3>
+                        <p class="text-muted">You understand how actual digital work is planned and executed.</p>
+                    </div>
+
+                    <!-- Reason 3 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                        </div>
+                        <h3>Mentor Guidance</h3>
+                        <p class="text-muted">You get support when you are confused or stuck.</p>
+                    </div>
+
+                    <!-- Reason 4 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                        </div>
+                        <h3>Beginner Friendly</h3>
+                        <p class="text-muted">Even if you are starting from zero, you can learn step by step.</p>
+                    </div>
+
+                    <!-- Reason 5 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+                        </div>
+                        <h3>Online + Offline Support</h3>
+                        <p class="text-muted">Choose learning mode according to your comfort.</p>
+                    </div>
+
+                    <!-- Reason 6 -->
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#FFCC00"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <h3>Career-Focused Skills</h3>
+                        <p class="text-muted">Learn skills that help in jobs, freelancing, internships, and content creation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews-section" id="reviews">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Students Trust <span class="accent">Practical Learning</span></h2>
+                    <p class="section-subtitle">Short feedback from learners who wanted clear guidance, real practice, and confidence to start work.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card glass-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"The best part was project practice. I understood how campaigns are planned instead of only watching theory."</p>
+                        <strong>Digital Marketing Student</strong>
+                    </div>
+                    <div class="review-card glass-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Video editing felt confusing before. Step-by-step tasks and review helped me build confidence."</p>
+                        <strong>Video Editing Student</strong>
+                    </div>
+                    <div class="review-card glass-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>"Mentor support made learning simple. I knew exactly what to practice next."</p>
+                        <strong>Beginner Learner</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-container">
+                <div class="faq-intro">
+                    <span class="section-tag">Common Doubts</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">We believe in transparent, honest responses. Here are the answers to things our students frequently ask.</p>
+                </div>
+                
+                <div class="faq-list">
+                    <!-- Q1 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How is this academy different from traditional institutes?</span>
+                            <span class="faq-icon-box"><svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18"><path d="M7 10l5 5 5-5z"/></svg></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Traditional institutes focus on selling certificates, memorizing tools, and passive listening. We focus on execution. We teach you workflows, help you practice on real briefs, and make you build a portfolio. You learn by doing, not just watching.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you guarantee a job?</span>
+                            <span class="faq-icon-box"><svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18"><path d="M7 10l5 5 5-5z"/></svg></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                No, we do not make fake job guarantee claims. Anyone who guarantees you a job simply wants to sell you a course. We focus on making your skills so solid and your portfolio so strong that you can land internships, freelance clients, or job opportunities based on your work.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What software or tools will I need to learn?</span>
+                            <span class="faq-icon-box"><svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18"><path d="M7 10l5 5 5-5z"/></svg></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                For the Video Editing track, you will need a computer that can run modern video editing software (Premiere Pro, DaVinci Resolve, or CapCut Desktop). For the Digital Marketing track, any standard computer with a modern web browser is sufficient. We focus on concepts, strategies, and workflows, not just buttons.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>I am complete beginner. Can I join?</span>
+                            <span class="faq-icon-box"><svg class="faq-arrow" viewBox="0 0 24 24" width="18" height="18"><path d="M7 10l5 5 5-5z"/></svg></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Yes, our curriculum starts from the basics and moves step-by-step to complex scenarios. Since the learning is structured around active practice, you will build confidence as you complete each assignment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Footer bar -->
+        <section class="stats-counter-section">
+            <div class="container stats-counter-container">
+                <div class="stat-counter-badge">
+                    <span class="badge-star">★</span> Practical Learning Focused Academy
+                </div>
+                <div class="stat-counter-grid">
+                    <div class="stat-c-item">
+                        <span class="stat-c-num">1000+</span>
+                        <span class="stat-c-label">Students Trained</span>
+                    </div>
+                    <div class="stat-c-item">
+                        <span class="stat-c-num">100+</span>
+                        <span class="stat-c-label">Practical Projects</span>
+                    </div>
+                    <div class="stat-c-item">
+                        <span class="stat-c-num">2</span>
+                        <span class="stat-c-label">Premium Courses</span>
+                    </div>
+                    <div class="stat-c-item">
+                        <span class="stat-c-num">100%</span>
+                        <span class="stat-c-label">Beginner Friendly</span>
+                    </div>
+                    <div class="stat-c-item">
+                        <span class="stat-c-num">Lifetime</span>
+                        <span class="stat-c-label">Mentor Support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Callback Counselling Form / Anchor Section -->
+        <section class="form-anchor-section" id="enroll-form-anchor">
+            <div class="container form-anchor-container">
+                <div class="form-anchor-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Start Building Practical Skills</h2>
+                    <p class="text-muted">Fill out this simple form to schedule a call with a mentor or download the syllabus structure.</p>
+                    <div class="social-box">
+                        <span>Follow Vande Digital Academy on social channels:</span>
+                        <div class="social-links-footer">
+                            <a href="https://www.youtube.com/@VandeDigitalAcademy" target="_blank" rel="noopener">YouTube</a>
+                            <a href="https://www.instagram.com/vandedigital_academy" target="_blank" rel="noopener">Instagram</a>
+                            <a href="https://www.linkedin.com/company/vande-digital-academy" target="_blank" rel="noopener">LinkedIn</a>
+                            <a href="https://www.facebook.com/profile.php?id=61586468146176" target="_blank" rel="noopener">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-card-container glass-card">
+                    <form id="enrollment-form-main" novalidate>
+                        <div class="form-group">
+                            <label for="c-name">Full Name</label>
+                            <input type="text" id="c-name" name="name" placeholder="e.g. Rahul Sharma" required>
+                            <span class="error-msg">Name is required</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="c-email">Email Address</label>
+                            <input type="email" id="c-email" name="email" placeholder="e.g. rahul@gmail.com" required>
+                            <span class="error-msg">Enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="c-phone">WhatsApp Number</label>
+                            <input type="tel" id="c-phone" name="phone" placeholder="e.g. 9876543210" pattern="[0-9]{10}" required>
+                            <span class="error-msg">Enter a valid 10-digit number</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="c-track">Select Track</label>
+                            <select id="c-track" name="track" required>
+                                <option value="" disabled selected>-- Choose Course --</option>
+                                <option value="digital-marketing">Digital Marketing Track</option>
+                                <option value="video-editing">Video Editing Track</option>
+                            </select>
+                            <span class="error-msg">Please select a course track</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="form-c-submit">
+                            Request Callback
+                        </button>
+                    </form>
+
+                    <!-- Success Box -->
+                    <div class="form-success-alert" id="form-c-success" style="display:none;">
+                        <svg class="success-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                        <div>
+                            <h4>Thank You!</h4>
+                            <p>Our counselor will call you on WhatsApp/Phone within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Counselling Modal Window -->
+    <div class="counselling-modal" id="counselling-modal">
+        <div class="modal-content glass-card">
+            <a href="#" class="modal-close" id="modal-close-trigger">&times;</a>
+            <h3>Talk to Our Skill Counselor</h3>
+            <p class="text-muted">Enter your contact details below. A mentor will contact you to answer your questions.</p>
+            <form id="modal-enroll-form" novalidate>
+                <div class="form-group">
+                    <label for="m-name">Your Name</label>
+                    <input type="text" id="m-name" placeholder="e.g. Amit Kumar" required>
+                </div>
+                <div class="form-group">
+                    <label for="m-phone">WhatsApp Number</label>
+                    <input type="tel" id="m-phone" placeholder="e.g. 9988776655" pattern="[0-9]{10}" required>
+                </div>
+                <div class="form-group">
+                    <label for="m-track">Course of Interest</label>
+                    <select id="m-track" required>
+                        <option value="" disabled selected>-- Select Course --</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="video-editing">Video Editing</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Details</button>
+            </form>
+            <div id="modal-success-msg" style="display: none; text-align: center; padding: 20px;">
+                <h4 style="color: var(--success); margin-bottom: 10px;">Details Submitted!</h4>
+                <p>We'll connect shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#FFCC00"/>
+                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="#FFCC00" stroke-width="2"/>
+                    </svg>
+                    <span class="logo-text"><span class="accent">VANDE</span> DIGITAL</span>
+                </a>
+                <p class="footer-tagline">Learn. Practice. Apply. Build.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Quick Links</h4>
+                <a href="#hero">Home</a>
+                <a href="#tracks">Courses</a>
+                <a href="#practical-focus">About Us</a>
+                <a href="#faq">FAQs</a>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Official Website</h4>
+                <a href="https://academy.vandedigital.com" target="_blank" rel="noopener">academy.vandedigital.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Vande Digital Academy. All Rights Reserved.</p>
+                <p class="footer-disclaimer">We focus on building real digital skills. Placement outcomes depend on student execution and portfolios.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS File Link -->
+    <script src="app.js"></script>
+</body>
+</html>
